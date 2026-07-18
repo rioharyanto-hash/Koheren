@@ -1,0 +1,53 @@
+name: pest_control
+description: "Pest Control Management App with Hybrid Database"
+publish_to: 'none'
+version: 1.1.2+8
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management & DI
+  get_it: any
+  
+  # Offline Database (Drift)
+  drift: any
+  sqlite3_flutter_libs: any
+  path_provider: any
+  path: any
+  
+  # Online Database (Supabase)
+  supabase_flutter: any
+  
+  # Utilities
+  uuid: any
+  equatable: any
+  dartz: any
+  flutter_dotenv: any
+  intl: any
+
+  go_router: any
+  flutter_riverpod: ^2.6.1
+  riverpod: ^2.6.1
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  google_fonts: any
+  file_picker: ^8.0.0
+  csv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: any
+  build_runner: any
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - .env
+    - assets/images/

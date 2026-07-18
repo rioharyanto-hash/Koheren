@@ -1,0 +1,107 @@
+=== TEMPLATE ANALYSIS ===
+Path: f:\Dokumenku\Lusi\KOHEREN PC\SPK 2025\template SPK.docx
+
+PARAGRAPHS:
+[1] PERSETUJUAN KERJA / JOB ORDER
+[2] Nomor  :  026/KE/TC/PK-JO/IX/25
+[4] CUSTOMER	: Ibu Ruth .-
+[6] LOKASI		: Jl. Janur Elok 8 Blok Qi 5 No.7 Kelapa Gading
+[7] Jakarta Utara .-
+[9] JENIS PEKERJAAN	: Pengendalian Rayap (Termite Control) .-
+[11] SPESIFIKASI PEKERJAAN	: a.	Lantai bawah
+[12] Penyuntikan dengan larutan termitisida seluruh kaki dinding pondasi bangunan dengan diameter lubang bor 0,6 cm / 0,8 cm jarak interval 40 cm – 60 cm .-
+[13] Penyuntikan dengan larutan termisida seluruh kusen pintu/jendela kayu .-
+[14] Penyemprotan dengan larutan termitisida seluruh komponen kayu-kayu bangunan ( kusen pintu / jendela, kitchen set, lemari, dll ) .-
+[15] b.  Lantai atas
+[16] Penyuntikan dengan larutan termisida seluruh kusen pintu/jendela kayu .-
+[17] Penyemprotan dengan larutan termitisida seluruh komponen kayu-kayu bangunan   ( kusen pintu / jendela, lemari, dag, dll ) .-
+[20] LUAS BANGUNAN	:  a. Lantai atas 	=  98 M² .-
+[21] b. Lantai bawah	=  90 M² .-
+[23] MULAI DIKERJAKAN	: Kamis, 04 September 2025 .-
+[25] BIAYA SERVICE	: Rp. 6.000.000,-
+[26] ( Enam Juta Rupiah ) .-
+[28] CARA PEMBAYARAN	: Tunai setelah pekerjaan selesai .-
+[40] ( Halim Muchardie ) .-                                                 ( Ibu Ruth ) .-
+[42] PERSETUJUAN KERJA / JOB ORDER
+[43] Nomor  :  026/KE/TC/PK-JO/IX/25
+[45] CUSTOMER	: Ibu Ruth .-
+[47] LOKASI		: Jl. Janur Elok 8 Blok Qi 5 No.7 Kelapa Gading
+[48] Jakarta Utara .-
+[50] JENIS PEKERJAAN	: Pengendalian Rayap (Termite Control) .-
+[52] SPESIFIKASI PEKERJAAN	: a.	Lantai bawah
+[53] Penyuntikan dengan larutan termitisida seluruh kaki dinding pondasi bangunan dengan diameter lubang bor 0,6 cm / 0,8 cm jarak interval 40 cm – 60 cm .-
+[54] Penyuntikan dengan larutan termisida seluruh kusen pintu/jendela kayu .-
+[55] Penyemprotan dengan larutan termitisida seluruh komponen kayu-kayu bangunan ( kusen pintu / jendela, kitchen set, lemari, dll ) .-
+[56] b.  Lantai atas
+[57] Penyuntikan dengan larutan termisida seluruh kusen pintu/jendela kayu .-
+[58] Penyemprotan dengan larutan termitisida seluruh komponen kayu-kayu bangunan   ( kusen pintu / jendela, lemari, dag, dll ) .-
+[60] LUAS BANGUNAN	:  a. Lantai atas 	=  98 M² .-
+[61] b. Lantai bawah	=  90 M² .-
+[63] MULAI DIKERJAKAN	: Kamis, 04 September 2025 .-
+[65] BIAYA SERVICE	: Rp. 6.000.000,-
+[66] ( Enam Juta Rupiah ) .-
+[68] CARA PEMBAYARAN	: Tunai setelah pekerjaan selesai .-
+[80] ( Halim Muchardie ) .-                                                 ( Ibu Ruth ) .-
+
+TABLES:
+Table 0:
+  Row 0: ['', 'JAKARTA ,', '']
+  Row 1: ['', 'Customer', '']
+Table 1:
+  Row 0: ['', 'JAKARTA ,', '']
+  Row 1: ['', 'Customer', '']
+
+============================================================
+
+=== SAMPLE (IBU RUTH) ANALYSIS ===
+Path: f:\Dokumenku\Lusi\KOHEREN PC\SPK 2025\SPK - 026 IBU RUTH.docx
+
+PARAGRAPHS:
+[1] PERSETUJUAN KERJA / JOB ORDER
+[2] Nomor  :  026/KE/TC/PK-JO/IX/25
+[4] CUSTOMER	: Ibu Ruth .-
+[6] LOKASI		: Jl. Janur Elok 8 Blok Qi 5 No.7 Kelapa Gading
+[7] Jakarta Utara .-
+[9] JENIS PEKERJAAN	: Pengendalian Rayap (Termite Control) .-
+[11] SPESIFIKASI PEKERJAAN	: a.	Lantai bawah
+[12] Penyuntikan dengan larutan termitisida seluruh kaki dinding pondasi bangunan dengan diameter lubang bor 0,6 cm / 0,8 cm jarak interval 40 cm – 60 cm .-
+[13] Penyuntikan dengan larutan termisida seluruh kusen pintu/jendela kayu .-
+[14] Penyemprotan dengan larutan termitisida seluruh komponen kayu-kayu bangunan ( kusen pintu / jendela, kitchen set, lemari, dll ) .-
+[15] b.  Lantai atas
+[16] Penyuntikan dengan larutan termisida seluruh kusen pintu/jendela kayu .-
+[17] Penyemprotan dengan larutan termitisida seluruh komponen kayu-kayu bangunan   ( kusen pintu / jendela, lemari, dag, dll ) .-
+[20] LUAS BANGUNAN	:  a. Lantai atas 	=  98 M² .-
+[21] b. Lantai bawah	=  90 M² .-
+[23] MULAI DIKERJAKAN	: Kamis, 04 September 2025 .-
+[25] BIAYA SERVICE	: Rp. 6.000.000,-
+[26] ( Enam Juta Rupiah ) .-
+[28] CARA PEMBAYARAN	: Tunai setelah pekerjaan selesai .-
+[40] ( Halim Muchardie ) .-                                                 ( Ibu Ruth ) .-
+[42] PERSETUJUAN KERJA / JOB ORDER
+[43] Nomor  :  026/KE/TC/PK-JO/IX/25
+[45] CUSTOMER	: Ibu Ruth .-
+[47] LOKASI		: Jl. Janur Elok 8 Blok Qi 5 No.7 Kelapa Gading
+[48] Jakarta Utara .-
+[50] JENIS PEKERJAAN	: Pengendalian Rayap (Termite Control) .-
+[52] SPESIFIKASI PEKERJAAN	: a.	Lantai bawah
+[53] Penyuntikan dengan larutan termitisida seluruh kaki dinding pondasi bangunan dengan diameter lubang bor 0,6 cm / 0,8 cm jarak interval 40 cm – 60 cm .-
+[54] Penyuntikan dengan larutan termisida seluruh kusen pintu/jendela kayu .-
+[55] Penyemprotan dengan larutan termitisida seluruh komponen kayu-kayu bangunan ( kusen pintu / jendela, kitchen set, lemari, dll ) .-
+[56] b.  Lantai atas
+[57] Penyuntikan dengan larutan termisida seluruh kusen pintu/jendela kayu .-
+[58] Penyemprotan dengan larutan termitisida seluruh komponen kayu-kayu bangunan   ( kusen pintu / jendela, lemari, dag, dll ) .-
+[60] LUAS BANGUNAN	:  a. Lantai atas 	=  98 M² .-
+[61] b. Lantai bawah	=  90 M² .-
+[63] MULAI DIKERJAKAN	: Kamis, 04 September 2025 .-
+[65] BIAYA SERVICE	: Rp. 6.000.000,-
+[66] ( Enam Juta Rupiah ) .-
+[68] CARA PEMBAYARAN	: Tunai setelah pekerjaan selesai .-
+[80] ( Halim Muchardie ) .-                                                 ( Ibu Ruth ) .-
+
+TABLES:
+Table 0:
+  Row 0: ['', 'JAKARTA ,', '']
+  Row 1: ['', 'Customer', '']
+Table 1:
+  Row 0: ['', 'JAKARTA ,', '']
+  Row 1: ['', 'Customer', '']

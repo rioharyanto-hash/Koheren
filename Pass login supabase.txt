@@ -1,0 +1,13 @@
+Pass login supabase
+
+user koherenpc@gmail.com
+pass Ke1985**
+
+pass database
+xxhDdgS4bjqOyjDD
+
+Project URL  https://olvrzseecazpkbszkrqk.supabase.co
+
+Anon Key : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9sdnJ6c2VlY2F6cGtic3prcnFrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzAyOTA0MjMsImV4cCI6MjA4NTg2NjQyM30.u6TxdGpljviSHVrvZID0GgvcDiBfsQhn49u5yfnXIHQ
+
+URL : postgresql://postgres:[xxhDdgS4bjqOyjDD]@db.olvrzseecazpkbszkrqk.supabase.co:5432/postgres

@@ -1,0 +1,70 @@
+============================================================
+PENAWARAN DOCUMENT TEMPLATE ANALYSIS
+============================================================
+
+PARAGRAPHS:
+----------------------------------------
+[0] Nomor	:	060/TC/11/2025	Jakarta, 17 November 2025.
+[2] Kepada Yth.
+[3] Bapak Andrias Setiawan
+[4] Villa Gading Indah Blok F 31
+[5] Kelapa Gading
+[6] Jakarta Utara
+[10] Dengan hormat,
+[12] Perihal		: 	Surat Penawaran Termite Control
+[14] Menindaklanjuti hasil survey hari Senin, 17 November 2025 , maka bersama ini kami sampaikan penawaran Pengendalian Rayap ( Termite Control ) sebagai berikut :
+[16] Proyek		: 	Rumah Tinggal
+[17] Alamat 	 		Villa Gading Indah Blok F 31  Kelapa Gading – Jakarta Utara.
+[19] Hasil Survey
+[20] Lantai bawah 	: 	ditemukan bekas rayap di dapur, kusen lantai bawah dan gudang belakang.
+[21] Lantai atas  	:  	ditemukan bekas rayap di kusen.
+[23] Scope pekerjaan dengan sistem pasca konstruksi sebagai berikut :
+[24] Lantai bawah
+[25] Penyuntikan dengan larutan termitisida seluruh kaki dinding pondasi bangunan dengan diameter lubang bor 0,6 cm / 0,8 cm jarak interval 40 cm – 60 cm.
+[26] Penyemprotan dengan larutan termitisida seluruh lis kusen pintu / jendela kayu.
+[27] Penyemprotan dengan larutan termitisida seluruh lantai sebelum pemasangan keramik.
+[28] Penyemprotan dengan larutan termitisida seluruh plafon, kitchen set, lemari dan seluruh komponen kayu-kayu bangunan.
+[29] Lantai atas
+[30] Penyemprotan dengan larutan termitisida seluruh lis kusen pintu / jendela kayu.
+[31] Penyemprotan dengan larutan termitisida seluruh dinding perbatasan.
+[32] Penyemprotan dengan larutan termitisida seluruh plafon, lemari dan seluruh komponen kayu-kayu bangunan.
+[33] Adapun bahan yang dipakai adalah sebagai berikut :
+[34] Termitisida	: 	PREMISE 200 SL buatan ENVU.
+[35] Bahan Aktif	: 	Imidakloprid 200 g/L.
+[36] Konsentrasi	: 	2,5 cc / liter air.
+[38] Luas bangunan	:
+[39] a. 	Lantai bawah 		= 	255	M2
+[40] b. 	Lantai atas 		= 	157	M2
+[46] Jumlah biaya untuk pekerjaan Termite Control, sebagai berikut :
+[47] Harga		= 	Rp.	20.010.000,-
+[48] Discount 20%		= 	Rp.    4.002.000,-
+[49] Total Harga		= 	Rp.  16.008.000,-
+[50] Terbilang			: 		Enam Belas Juta Delapan Ribu Rupiah.
+[51] Garansi		:		3 (Tiga) Tahun, terhitung sejak pekerjaan Pengendalian Rayap            ( Termite Control ) dimulai, dalam arti apabila dalam jangka waktu tersebut masih timbul hama rayap pada bangunan tersebut maka kami akan segera mengadakan service ulang tanpa dipungut biaya apapun / cuma-cuma pada tempat dimana timbulnya rayap.
+[53] Catatan 	:
+[54] Harga diatas nett dan belum termasuk PPN.
+[55] Cara pembayaran 	:	-	Uang muka sebesar	:	20%,	pada saat tanda tangan SPK.
+[56] Pelunasan sebesar 	:	80%,	setelah pekerjaan selesai seluruhnya.
+[57] Pelaksanaan pekerjaan sesuai dengan dilapangan setiap hari kerja Senin sampai dengan Sabtu.
+[58] Penawaran berlaku selama 1 (satu) bulan.
+[61] Demikianlah penawaran kami, atas perhatian dan kerjasamanya kami ucapkan terima kasih.
+[64] Hormat kami,
+[70] Lusi Febrianti
+
+TABLES:
+----------------------------------------
+
+============================================================
+IDENTIFIED DYNAMIC FIELDS/PLACEHOLDERS:
+============================================================
+
+Potential Dynamic Values (Manual Check):
+  - Nomor	:	060/TC/11/2025	Jakarta, 17 November 2025.
+  - Perihal		: 	Surat Penawaran Termite Control
+  - Kepada Yth.
+  - Rp.	20.010.000,-
+  - Rp.    4.002.000,-
+  - Rp.  16.008.000,-
+  - Jakarta, 17 November 2025.
+  - Jakarta Utara
+  - Jakarta Utara.
